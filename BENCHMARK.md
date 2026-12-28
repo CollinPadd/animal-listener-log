@@ -4,8 +4,11 @@ First guesses are saved once and never changed. Better means fewer unsure guesse
 
 | Guide | First guess unsure | Unsure settled later | Second look agreed |
 |---|---|---|---|
-| v1 | 6 of 31 (19%) | 2 of 6 (33%) | 4 of 4 (100%) |
-| v2 | - | - | - |
-| All | 6 of 31 (19%) | 2 of 6 (33%) | 4 of 4 (100%) |
+| v1 | 6 of 31 (19%) | 3 of 6 (50%) | 4 of 4 (100%) |
+| v2 | 11 of 45 (24%) | 0 of 11 (0%) | 2 of 2 (100%) |
+| v3 | - | - | - |
+| All | 17 of 76 (22%) | 3 of 17 (17%) | 6 of 6 (100%) |
 
 **Limit:** the same sorter makes both looks, so this measures consistency, not correctness. Only corrections from the owner can show how often it is right.
+
+Near-copies of the last sorted photo are left out from 2026-12-27. Earlier ones are still counted, which can make the early numbers look better.
