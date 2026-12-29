@@ -5,10 +5,10 @@ Louie is slender and lighter. Reggie is darker and fluffy.
 
 | Bed | Louie | Reggie | Both | Unsure | Empty |
 |---|---|---|---|---|---|
-| grey | 5 | 5 | 0 | 14 | 32 |
-| striped | 29 | 22 | 0 | 0 | 5 |
+| grey | 22 | 45 | 3 | 47 | 83 |
+| striped | 90 | 50 | 0 | 3 | 57 |
 
-Near-copies skipped: 2. They look the same as the last sorted photo, so they are not counted.
+Near-copies skipped: 29. They look the same as the last sorted photo, so they are not counted.
 
 - 2026-12-24 22:38: grey bed: Louie; striped bed: Reggie.
 - 2026-12-24 22:43: grey bed: empty; striped bed: Reggie. Note: clear view, bold stripes on face and legs.
@@ -66,3 +66,147 @@ Near-copies skipped: 2. They look the same as the last sorted photo, so they are
 - 2026-12-26 11:09: grey bed: empty; striped bed: Reggie. Note: striped: asleep, fluffy, very clear bands on side, legs and face; grey: same still orange shape, probably an object.
 - 2026-12-26 11:19: grey bed: empty; striped bed: Reggie. Note: striped: still asleep, fluffy, very clear bands; grey: same still orange shape, probably an object.
 - 2026-12-26 11:24: grey bed: empty; striped bed: Reggie. Note: striped: asleep with a paw over the face, fluffy belly, clear bands on front leg; grey: same still orange shape, probably an object.
+- 2026-12-26 11:29: grey bed: empty; striped bed: Reggie. Note: striped: leaning out over the edge, deep orange, fluffy, bands on side; grey: same still orange shape, probably an object.
+- 2026-12-26 11:34: grey bed: Reggie; striped bed: empty. Note: facing away; judged on the deep orange coat, since no bands or face show, so less certain.
+- 2026-12-26 11:44: grey bed: Reggie; striped bed: empty. Note: deep orange head with clear dark stripes by the eye; the body is hidden by the rim.
+- 2026-12-26 11:49: grey bed: a cat, not sure which; striped bed: empty. Note: only the top of a fluffy body shows, no face; probably still Reggie from 11:44.
+- 2026-12-26 12:09: grey bed: Reggie; striped bed: empty. Note: deep orange head turned away; judged on colour, no bands show, so less certain.
+- 2026-12-26 12:14: grey bed: a cat, not sure which; striped bed: empty. Note: lying low, only strips of fluffy fur show over the rim; probably still Reggie from 11:44.
+- 2026-12-26 12:19: grey bed: Reggie; striped bed: empty. Note: fluffy orange fur with some darker marks; face hidden.
+- 2026-12-26 12:34: grey bed: Reggie; striped bed: empty. Note: head up, deep orange coat, fluffy back with marks.
+- 2026-12-26 16:19: grey bed: Louie; striped bed: empty. Note: pale, smooth plain back, light head; partly hidden by the rim.
+- 2026-12-26 16:24: grey bed: Louie; striped bed: empty. Note: looking straight at the camera; pale slim face, big ears, plain back.
+- 2026-12-26 16:29: grey bed: Louie; striped bed: empty. Note: one cat lying down, though the app marked two; smooth plain back, pale head.
+- 2026-12-26 16:39: grey bed: Louie; striped bed: empty. Note: lying down, smooth plain back, pale head; nearly the same as 16:29.
+- 2026-12-26 16:59: grey bed: Reggie; striped bed: empty. Note: darker orange, dark stripes on head and soft bands along the back.
+- 2026-12-26 17:04: grey bed: Reggie; striped bed: Louie. Note: striped: very clear view, pale, slim face, plain sides, faint leg bands; grey: face hidden, but darker and fluffier in the same light.
+- 2026-12-26 17:29: grey bed: empty; striped bed: Louie. Note: asleep, pale, smooth coat, soft faint leg bands; a round darker patch shows on the side.
+- 2026-12-26 17:39: grey bed: empty; striped bed: Louie. Note: head up, eyes closed; pale, slim face, plain sides, faint leg bands; the darker patch from 17:29 is not visible, so probably just how the fur lay.
+- 2026-12-26 17:44: grey bed: empty; striped bed: Louie. Note: asleep with one arm over the head; pale, smooth coat, soft faint bands.
+- 2026-12-26 17:49: grey bed: empty; striped bed: Louie. Note: asleep, pale, smooth coat, slim face; soft bands on side and legs show in this light but are faint.
+- 2026-12-26 17:59: grey bed: empty; striped bed: Louie. Note: slender, light, faint stripes, asleep on his side.
+- 2026-12-26 18:04: grey bed: empty; striped bed: Louie. Note: slender, light, faint stripes, asleep with paws stretched out.
+- 2026-12-26 18:44: grey bed: a cat, not sure which; striped bed: a cat, not sure which. Note: both beds full; striped: deeper orange and ringed tail, but nearly plain sides, so the signs disagree; grey: only ears and back show.
+- 2026-12-26 18:49: grey bed: a cat, not sure which; striped bed: a cat, not sure which. Note: striped: asleep with chin on the rim; fluffy and deeper orange like Reggie, but sides nearly plain like Louie; grey: only an ear and back show.
+- 2026-12-26 18:54: grey bed: Louie; striped bed: Reggie. (settled on a second look) Note: striped: fluffy, deeper orange, clear bands on back and legs, asleep; grey: only a strip of back shows, the app missed it.
+- 2026-12-26 19:04: grey bed: a cat, not sure which; striped bed: Reggie. Note: striped: fluffy, deeper orange, clear bands on legs, asleep with an arm stretched out; grey: only a strip of back shows, the app missed it.
+- 2026-12-26 19:09: grey bed: a cat, not sure which; striped bed: Reggie. Note: striped: fluffy, deeper orange, clear bands on legs, asleep; grey: only a strip of back shows, the app missed it.
+- 2026-12-26 19:14: grey bed: a cat, not sure which; striped bed: Reggie. Note: striped: fluffy, deeper orange, clear bands on legs, asleep with head tipped back; grey: only a plain back shows, the app missed it.
+- 2026-12-26 19:19: grey bed: a cat, not sure which; striped bed: Reggie. Note: striped: fluffy, deeper orange, clear bands on front legs, asleep; grey: only a plain back shows, the app missed it.
+- 2026-12-26 19:24: grey bed: a cat, not sure which; striped bed: Reggie. Note: striped: fluffy, deeper orange, banded back, head up with eyes shut and one arm hanging over the rim; grey: only a plain back shows, the app missed it.
+- 2026-12-26 19:29: grey bed: a cat, not sure which; striped bed: Reggie. Note: striped: very fluffy, banded front leg, asleep half upside down with chin up and an arm by the face; grey: only a plain back shows, the app missed it.
+- 2026-12-26 19:34: grey bed: a cat, not sure which; striped bed: Reggie. Note: striped: fluffy, deeper orange, clear bands on legs, head up with eyes shut; grey: only a plain back shows, the app missed it.
+- 2026-12-26 19:39: grey bed: a cat, not sure which; striped bed: Reggie. Note: striped: fluffy, deeper orange, banded sides, curled up facing the other way; grey: only a plain back shows, the app missed it.
+- 2026-12-26 19:54: grey bed: a cat, not sure which; striped bed: Reggie. Note: striped: deeper orange, clear bands on sides and legs, asleep with face against the rim; grey: a pale plain back shows, the app missed it.
+- 2026-12-26 19:59: grey bed: a cat, not sure which; striped bed: Reggie. Note: striped: fluffy, deeper orange, bands on side and legs, asleep on one side; grey: only a plain back shows, the app missed it.
+- 2026-12-26 20:04: grey bed: a cat, not sure which; striped bed: Reggie. Note: striped: fluffy, deeper orange, banded flank, leaning out over the rim with head out of the picture; grey: only an ear and back show, the app missed it.
+- 2026-12-26 20:09: grey bed: Louie; striped bed: Reggie. Note: grey: head and ears up, clearly paler than the cat below; striped: fluffy, deeper orange, bold bands, asleep.
+- 2026-12-26 20:14: grey bed: Louie; striped bed: Reggie. Note: grey: paler, plain side and pale head; striped: fluffy, deeper orange, bold bands on legs, asleep with head tilted on the rim.
+- 2026-12-26 20:19: grey bed: Louie; striped bed: Reggie. Note: grey: plain side, pale head; striped: fluffy, deeper orange, banded back and legs, asleep with face tucked down.
+- 2026-12-26 22:29: grey bed: a cat, not sure which; striped bed: empty. Note: grey: an ear and part of the back show, fairly deep orange, but sides and legs are hidden.
+- 2026-12-26 22:34: grey bed: Reggie; striped bed: Louie. Note: striped: slender, pale face, faint stripes, awake with head up; grey: ears and back, clearly deeper orange than the cat below.
+- 2026-12-27 07:57: grey bed: empty; striped bed: Louie. Note: slender, smooth coat, plain sides; dim morning light, so colour counts for little; awake and looking out of the window.
+- 2026-12-27 08:02: grey bed: empty; striped bed: Louie. Note: slender, smooth coat, plain sides, thin tail wrapped around; dim morning light; nodding off.
+- 2026-12-27 08:07: grey bed: Reggie; striped bed: Louie. Note: grey: darker orange, sitting up; striped: paler, smooth coat, plain sides, awake and looking down.
+- 2026-12-27 08:12: grey bed: Reggie; striped bed: Louie. Note: grey: darker orange with stripes on the back, looking away; striped: paler, smooth coat, plain sides.
+- 2026-12-27 08:17: grey bed: Reggie; striped bed: Louie. Note: grey: deeper orange, head down on the rim; striped: paler, slender, plain sides, tail wrapped around, dozing.
+- 2026-12-27 08:22: grey bed: Reggie; striped bed: Louie. Note: grey: deeper orange, strong face stripes, head up with eyes shut; striped: paler, slender, plain sides, asleep.
+- 2026-12-27 08:27: grey bed: Reggie; striped bed: Louie. Note: grey: deeper orange, clear stripes, eyes shut; striped: paler, slender, plain sides, asleep in the sun.
+- 2026-12-27 08:32: grey bed: Reggie; striped bed: Louie. Note: grey: deeper orange, clear stripes, eyes shut; striped: paler, slender, plain sides, curled in the sun with tail around.
+- 2026-12-27 08:37: grey bed: Reggie; striped bed: Louie. Note: grey: deeper orange, clear stripes, asleep with chin on the rim; striped: paler, slender, plain sides, curled up asleep with a paw pad showing.
+- 2026-12-27 08:42: grey bed: Reggie; striped bed: Louie. Note: grey: deeper orange, striped back, head tucked down; striped: paler, slender, faint stripes, curled up asleep.
+- 2026-12-27 08:47: grey bed: Reggie; striped bed: Louie. Note: very clear view of both; grey: deeper orange, striped, sitting up wide awake; striped: paler, slender, faint stripes, eyes half open.
+- 2026-12-27 08:52: grey bed: empty; striped bed: Louie. Note: pale, slender, faint stripes, curled up asleep in the sun.
+- 2026-12-27 09:02: grey bed: empty; striped bed: Louie. Note: pale, slender, faint stripes, asleep with an arm stretched out.
+- 2026-12-27 09:07: grey bed: Reggie; striped bed: Louie. Note: grey: deeper orange, bold stripes, back in bed and sleepy; striped: pale, slender, faint stripes, asleep on one side with a paw curled.
+- 2026-12-27 09:12: grey bed: Reggie; striped bed: Louie. Note: grey: deeper orange, striped back, head down; striped: pale, slender, faint stripes, asleep with a paw curled; both napping.
+- 2026-12-27 09:22: grey bed: Reggie; striped bed: Louie. Note: grey: deeper orange, striped back, head down; striped: pale, slender, faint stripes, asleep with a paw curled.
+- 2026-12-27 09:27: grey bed: Reggie; striped bed: Louie. Note: grey: deeper orange, bands on the back, curled up; striped: pale, slender, faint stripes, dozing with paws tucked.
+- 2026-12-27 09:32: grey bed: Reggie; striped bed: Louie. Note: grey: deeper orange, bands on the back, curled up; striped: pale, slender, faint stripes, curled in a ball asleep.
+- 2026-12-27 09:37: grey bed: Reggie; striped bed: Louie. Note: grey: deeper orange, bands on the back, curled up; striped: pale, slender, faint stripes, asleep.
+- 2026-12-27 09:42: grey bed: Reggie; striped bed: Louie. Note: grey: deeper orange, bands on the back, curled up; striped: pale, slender, faint stripes, curled up tight with all paws together.
+- 2026-12-27 09:47: grey bed: Reggie; striped bed: Louie. Note: grey: deeper orange, fluffy, curled up with head hidden; striped: pale, slender, faint stripes, stretched out on one side asleep.
+- 2026-12-27 09:52: grey bed: Reggie; striped bed: Louie. Note: very clear view of both; grey: deep orange, fluffy, grooming or settling; striped: pale, slender, plain sides, awake and facing the other cat.
+- 2026-12-27 10:27: grey bed: empty; striped bed: Louie. Note: pale, slender, plain sides, awake and looking down.
+- 2026-12-27 10:32: grey bed: empty; striped bed: Louie. Note: pale, slender, plain sides, face turned to the sun with eyes shut.
+- 2026-12-27 10:37: grey bed: empty; striped bed: Louie. Note: pale, slender, plain sides, nodding off in the sun.
+- 2026-12-27 10:42: grey bed: empty; striped bed: Louie. Note: pale, slender, faint stripes, curled up asleep.
+- 2026-12-27 13:42: grey bed: Reggie; striped bed: empty. Note: deeper orange even in bright light, fluffy back, face hidden behind the rim.
+- 2026-12-27 13:47: grey bed: Reggie; striped bed: empty. Note: deeper orange, fluffy back, lying low with one ear up.
+- 2026-12-27 13:52: grey bed: Reggie; striped bed: empty. Note: fluffy coat, deeper orange, curled up facing away; partly hidden by the rim.
+- 2026-12-27 13:57: grey bed: Reggie; striped bed: empty. Note: very fluffy coat, stretched along the bed with a leg up on the side; head not visible.
+- 2026-12-27 14:42: grey bed: Louie; striped bed: empty. Note: paler, smooth coat, plain face and sides; one eye half open, head resting on the rim.
+- 2026-12-27 14:47: grey bed: empty; striped bed: Louie. Note: pale, slender, smooth coat, sitting up and leaning over to look out of the window.
+- 2026-12-27 14:52: grey bed: empty; striped bed: Louie. Note: pale, slender, faint stripes, lying down with head up and eyes shut.
+- 2026-12-27 14:57: grey bed: empty; striped bed: Louie. Note: pale, slender, faint stripes, caught mid-move with head blurred.
+- 2026-12-27 15:02: grey bed: empty; striped bed: Louie. Note: pale, slender, faint stripes, asleep with nose against the rim.
+- 2026-12-27 15:07: grey bed: empty; striped bed: Louie. Note: pale, slender, faint stripes, dozing with head propped on the rim.
+- 2026-12-27 15:17: grey bed: empty; striped bed: Louie. Note: pale, slender, faint stripes, asleep with head on the rim and front legs out.
+- 2026-12-27 15:37: grey bed: Louie; striped bed: empty. Note: pale, smooth coat, plain back and face, asleep with head on the rim.
+- 2026-12-27 15:52: grey bed: Louie; striped bed: empty. Note: pale face, smooth coat, plain back, asleep in the sun with chin on the rim.
+- 2026-12-27 16:02: grey bed: a cat, not sure which; striped bed: empty. Note: only a pale, plain-looking back shows above the rim; no head, sides or legs in view.
+- 2026-12-27 16:17: grey bed: a cat, not sure which; striped bed: empty. Note: only a bit of back shows above the rim, and the light is dim.
+- 2026-12-27 16:22: grey bed: a cat, not sure which; striped bed: empty. Note: dim light; only a small part of the cat shows above the rim.
+- 2026-12-27 16:27: grey bed: a cat, not sure which; striped bed: empty. Note: dim light; only one ear and a bit of back show above the rim.
+- 2026-12-27 16:37: grey bed: a cat, not sure which; striped bed: empty. Note: very dim and grainy; head and back partly in view but colour and stripes cannot be read.
+- 2026-12-27 16:42: grey bed: a cat, not sure which; striped bed: empty. Note: very dim and grainy; a cat is there, perhaps with a paw up, but colour and stripes cannot be read.
+- 2026-12-27 16:57: grey bed: a cat, not sure which; striped bed: empty. Note: very dim and grainy; one cat with ears showing; the app drew a second box, but it looks like bare bed.
+- 2026-12-27 17:22: grey bed: a cat, not sure which; striped bed: empty. Note: very dim and grainy; a cat's back shows, but colour and stripes cannot be read.
+- 2026-12-27 17:32: grey bed: a cat, not sure which; striped bed: empty. Note: very dim and grainy; a curled-up back shows, but colour and stripes cannot be read.
+- 2026-12-27 17:37: grey bed: a cat, not sure which; striped bed: empty. Note: very dim and grainy; one cat with head up and a leg stretched over the rim; the app's second box looks like bare bed.
+- 2026-12-27 17:57: grey bed: a cat, not sure which; striped bed: empty. Note: very dim and grainy; a low shape that looks like a cat lying down with a leg up the side, not clear which.
+- 2026-12-27 21:32: grey bed: empty; striped bed: Louie. Note: slender, pale face, faint stripes, dozing with head up.
+- 2026-12-27 21:37: grey bed: empty; striped bed: Louie. Note: slender, pale face, faint stripes, dozing with head up.
+- 2026-12-27 21:42: grey bed: empty; striped bed: Louie. Note: slender, pale, faint stripes, asleep with front paws tucked together.
+- 2026-12-27 21:47: grey bed: empty; striped bed: Louie. Note: slender, pale, faint stripes, drowsy with head against the rim.
+- 2026-12-27 22:47: grey bed: empty; striped bed: Louie. Note: pale, smooth coat, light bands on the legs, asleep with head on the rim.
+- 2026-12-27 22:52: grey bed: empty; striped bed: Louie. Note: pale, smooth coat, light bands on the legs, asleep with face hidden in the front paws.
+- 2026-12-28 08:59: grey bed: empty; striped bed: Louie. Note: pale, slender, smooth coat, plain sides, awake and looking toward the window.
+- 2026-12-28 09:04: grey bed: empty; striped bed: Louie. Note: pale, slender, smooth coat, plain sides, awake and looking away.
+- 2026-12-28 09:09: grey bed: empty; striped bed: Louie. Note: slender, smooth coat, plain sides, curled up with eyes shut in the sun, chin on the rim.
+- 2026-12-28 09:14: grey bed: empty; striped bed: Louie. Note: slender, smooth coat, plain sides, asleep in the sun with nose on the rim.
+- 2026-12-28 09:24: grey bed: empty; striped bed: Louie. Note: slender, smooth coat, plain sides, curled up asleep with face tucked down.
+- 2026-12-28 09:29: grey bed: empty; striped bed: Louie. Note: slender, smooth coat, plain sides, curled up small with eyes open.
+- 2026-12-28 09:54: grey bed: Reggie; striped bed: empty. Note: deep orange even in bright light, fluffy, sitting up with eyes shut.
+- 2026-12-28 09:59: grey bed: Reggie; striped bed: empty. Note: deep orange, fluffy, head up with eyes shut.
+- 2026-12-28 10:14: grey bed: Reggie; striped bed: empty. Note: deep orange, fluffy, clear face stripes, dozing with head up.
+- 2026-12-28 10:19: grey bed: Reggie; striped bed: empty. Note: fluffy, orange with bands on the back, lying low with one ear showing.
+- 2026-12-28 10:29: grey bed: Reggie; striped bed: empty. Note: deep orange, clear stripes on face and back, head up with eyes shut.
+- 2026-12-28 10:44: grey bed: Reggie; striped bed: empty. Note: fluffy, orange with bands on the back, curled up with head hidden.
+- 2026-12-28 11:09: grey bed: empty; striped bed: Reggie. Note: deep orange even in bright light, fluffy, stripes on the neck, awake and looking away.
+- 2026-12-28 11:14: grey bed: empty; striped bed: Reggie. Note: Curled asleep with one front leg stretched out. Clear bands on the side and legs, fluffy coat..
+- 2026-12-28 11:19: grey bed: empty; striped bed: Reggie. Note: Awake, head up, looking towards the window light. Bands on the hip and back leg, thick coat; the sun softens the stripes..
+- 2026-12-28 11:29: grey bed: empty; striped bed: a cat, not sure which. Note: Head bowed, tucked in. Mixed signs: deep orange, thick coat, but the side is blotchy with no clear bands..
+- 2026-12-28 12:44: grey bed: empty; striped bed: Reggie. Note: Asleep with chin on the rim. Clear bands on the front leg, fluffy coat; strong sun washes out the side, so less certain..
+- 2026-12-28 12:49: grey bed: Louie; striped bed: Reggie. Note: Side by side: the grey bed cat is paler, slim-faced and nearly plain; the striped bed cat is deeper orange and fluffier, stretching a paw over the rim..
+- 2026-12-28 12:54: grey bed: Louie; striped bed: Reggie. Note: Both napping. The grey bed cat is slim and nearly plain; the striped bed cat is deeper orange and fluffy, paw still over the rim..
+- 2026-12-28 12:59: grey bed: Louie; striped bed: Reggie. Note: Both asleep. The grey bed cat is slim, pale and nearly plain; the striped bed cat is fluffy with bands on the back leg, head resting on the rim..
+- 2026-12-28 13:04: grey bed: Louie; striped bed: Reggie. Note: The striped bed cat dozes sitting up, with clear bands on the side and legs and a thick coat. The grey bed cat is slim and pale with faint stripes..
+- 2026-12-28 13:09: grey bed: empty; striped bed: Reggie. Note: Dozing with head up in the sun. Clear bands on the side and front legs, fluffy chest..
+- 2026-12-28 13:14: grey bed: empty; striped bed: Reggie. Note: Dozing upright, eyes shut. Deep orange, thick coat, broken bands along the side..
+- 2026-12-28 13:19: grey bed: empty; striped bed: Reggie. Note: Awake, looking back over the shoulder. Thick coat with broken bands along the side..
+- 2026-12-28 13:24: grey bed: empty; striped bed: Reggie. Note: Sunbathing with chin over the rim, eyes shut. Deep orange with clear bands down the side and shoulder..
+- 2026-12-28 14:39: grey bed: Louie; striped bed: empty. Note: Sitting up tall, looking down. Slim, pale, short coat with only faint stripes..
+- 2026-12-28 14:44: grey bed: empty; striped bed: Louie. Note: Lying with head up, eyes nearly shut. Pale and slim, faint stripes on the back leg, plain side..
+- 2026-12-28 14:49: grey bed: empty; striped bed: Louie. Note: Alert, peering over the rim. Pale, slim neck, faint stripes on the legs, side nearly plain..
+- 2026-12-28 14:54: grey bed: empty; striped bed: Louie. Note: Relaxed, front paws crossed. Pale and slim, faint stripes on the back leg only..
+- 2026-12-28 15:04: grey bed: empty; striped bed: Louie. Note: Washing a front paw, tongue out. Pale, slim, plain side..
+- 2026-12-28 15:09: grey bed: empty; striped bed: Louie. Note: Head bowed, curled up with all paws together. Pale, slim, plain side..
+- 2026-12-28 15:14: grey bed: a cat, not sure which; striped bed: empty. Note: Mostly hidden by the rim and blurred: an ear and part of the back. Looks plain, but too little to be sure..
+- 2026-12-28 15:19: grey bed: a cat, not sure which; striped bed: empty. Note: Only two ears and a strip of back above the rim; no sides or legs to judge by..
+- 2026-12-28 15:29: grey bed: a cat, not sure which; striped bed: empty. Note: One ear and a strip of back above the rim; not enough to judge..
+- 2026-12-28 15:39: grey bed: a cat, not sure which; striped bed: empty. Note: Ear tips and a strip of back above the rim; not enough to judge..
+- 2026-12-28 16:54: grey bed: a cat, not sure which; striped bed: empty. Note: Curled up low in dim light. The back looks plain, but the picture is soft and most of the cat is hidden..
+- 2026-12-28 17:24: grey bed: both cats; striped bed: empty. Note: Both cats at the grey bed: a fluffy, deeper orange one climbing in from the side, face to face with a paler, plainer one already curled up inside..
+- 2026-12-28 17:29: grey bed: a cat, not sure which; striped bed: empty. Note: Two patches of fur above the rim with a gap between them, blurred. Probably one cat low in the bed, but which one is not clear..
+- 2026-12-28 18:44: grey bed: Reggie; striped bed: empty. Note: Leaning up with a front paw over the rim. Deep orange, clear bands along the back and side..
+- 2026-12-28 18:49: grey bed: Reggie; striped bed: empty. Note: Lying with head up, looking to the side. Deep orange, bold bands along the side..
+- 2026-12-28 19:29: grey bed: empty; striped bed: Louie. Note: Wearing a dark harness, head bowed. Pale, short smooth coat, thin faint stripes on the side and legs..
+- 2026-12-28 19:34: grey bed: empty; striped bed: Louie. Note: Dozing in the harness, tail over the rim. Pale, smooth coat, thin faint stripes..
+- 2026-12-28 19:39: grey bed: empty; striped bed: Louie. Note: Curled asleep in the harness, head down on the front legs. Pale, smooth coat, thin faint stripes..
+- 2026-12-28 19:44: grey bed: empty; striped bed: Louie. Note: Awake and alert in the harness. Pale, slim face, smooth coat, thin faint stripes..
+- 2026-12-28 20:04: grey bed: Louie; striped bed: empty. Note: Low in the bed: pale ears, plain smooth neck and back, a bit of dark strap showing. Partly hidden, so less certain..
+- 2026-12-28 20:14: grey bed: Reggie; striped bed: empty. Note: Head up over the rim. Deep orange, fluffy, bands on the side and strong face stripes..
+- 2026-12-28 20:19: grey bed: Reggie; striped bed: empty. Note: Asleep with head on the rim, paw by the chin. Deep orange, fluffy, strong face stripes. Something dark lies underneath, like a strap; a second cat below is possible but not clear..
+- 2026-12-28 20:24: grey bed: both cats; striped bed: empty. Note: Three ears showing when enlarged: two on the nearer head and a third lower on the left. Both curled up in the small bed together..
+- 2026-12-28 20:29: grey bed: both cats; striped bed: empty. Note: Cuddle: two heads side by side, a deeper orange striped one on the left and a paler, plainer one on the right, with a bit of dark strap below..
